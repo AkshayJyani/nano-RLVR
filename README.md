@@ -94,6 +94,7 @@ plot.py              Plotting script
 The "nano" is about the RL algorithm, not the model — we use HuggingFace transformers to load `Qwen/Qwen3-0.6B-Base`. No DeepSpeed, no FSDP, no vLLM. No trainer classes or callback systems. Just functions and a for-loop.
 
 ## References
+- [nano-rlvr](https://github.com/karinazad/nano-rlvr)
 - [DeepSeek-R1](https://arxiv.org/abs/2501.12948) — GRPO + RLVR for reasoning
 - [DeepSeek-Math](https://arxiv.org/abs/2402.03300) — original GRPO paper
 - [nanoGPT](https://github.com/karpathy/nanoGPT)
